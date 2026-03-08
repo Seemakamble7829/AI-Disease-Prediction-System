@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="500" viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f8f9fa; }
+      .panel { fill: #ffffff; stroke: #e6e9ee; }
+      .header { font: 24px 'Segoe UI', Arial, sans-serif; fill: #0f1724; font-weight: 700; }
+      .sub { font: 14px 'Segoe UI', Arial, sans-serif; fill: #334155; }
+      .checkbox { fill: #fff; stroke: #94a3b8; }
+      .button { fill: #0ea5a3; color: white; }
+      .muted { fill: #64748b; font-size:12px; }
+    </style>
+  </defs>
+  <rect class="bg" width="100%" height="100%" />
+
+  <!-- Main container -->
+  <g transform="translate(30,30)">
+    <!-- Left column (controls) -->
+    <rect class="panel" x="0" y="0" width="420" height="440" rx="8"/>
+    <text x="20" y="40" class="header">AI Disease Prediction System</text>
+    <text x="20" y="66" class="sub">Select symptoms and click Predict</text>
+
+    <!-- Checkboxes -->
+    <g transform="translate(20,90)">
+      <g transform="translate(0,0)">
+        <rect class="checkbox" x="0" y="0" width="18" height="18" rx="3"/>
+        <text x="28" y="14" class="muted">Fever</text>
+      </g>
+      <g transform="translate(0,34)">
+        <rect class="checkbox" x="0" y="0" width="18" height="18" rx="3"/>
+        <text x="28" y="14" class="muted">Cough</text>
+      </g>
+      <g transform="translate(0,68)">
+        <rect class="checkbox" x="0" y="0" width="18" height="18" rx="3"/>
+        <text x="28" y="14" class="muted">Headache</text>
+      </g>
+      <g transform="translate(0,102)">
+        <rect class="checkbox" x="0" y="0" width="18" height="18" rx="3"/>
+        <text x="28" y="14" class="muted">Fatigue</text>
+      </g>
+      <g transform="translate(0,136)">
+        <rect class="checkbox" x="0" y="0" width="18" height="18" rx="3"/>
+        <text x="28" y="14" class="muted">Nausea</text>
+      </g>
+      <g transform="translate(0,170)">
+        <rect class="checkbox" x="0" y="0" width="18" height="18" rx="3"/>
+        <text x="28" y="14" class="muted">Sore Throat</text>
+      </g>
+      <g transform="translate(0,204)">
+        <rect class="checkbox" x="0" y="0" width="18" height="18" rx="3"/>
+        <text x="28" y="14" class="muted">Runny Nose</text>
+      </g>
+      <g transform="translate(0,238)">
+        <rect class="checkbox" x="0" y="0" width="18" height="18" rx="3"/>
+        <text x="28" y="14" class="muted">Body Pain</text>
+      </g>
+
+      <!-- Predict button -->
+      <g transform="translate(0,290)">
+        <rect x="0" y="0" width="140" height="36" rx="6" fill="#0ea5a3"/>
+        <text x="70" y="24" font-size="14" fill="#ffffff" text-anchor="middle">Predict Disease</text>
+      </g>
+    </g>
+  
+    <!-- Right column (results) -->
+    <rect class="panel" x="460" y="0" width="360" height="440" rx="8"/>
+    <text x="480" y="40" class="header">Prediction</text>
+    <text x="480" y="72" class="sub">Predicted disease and confidence</text>
+
+    <!-- Result card -->
+    <g transform="translate(480,100)">
+      <rect x="0" y="0" width="300" height="120" rx="6" fill="#ecfeff" stroke="#06b6d4"/>
+      <text x="16" y="36" font-size="18" fill="#064e3b" font-weight="700">Predicted: Flu</text>
+      <text x="16" y="64" class="muted">Confidence: 87.5%</text>
+    </g>
+
+    <!-- Details -->
+    <g transform="translate(480,240)">
+      <text x="0" y="0" class="sub">Input Symptoms:</text>
+      <text x="0" y="28" class="muted">Fever, Cough, Body Pain</text>
+    </g>
+
+  </g>
+</svg>

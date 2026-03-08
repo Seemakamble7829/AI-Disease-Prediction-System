@@ -1,0 +1,21 @@
+Test accuracy: 0.8333
+
+Classification report:
+                precision    recall  f1-score   support
+
+      COVID-19       1.00      1.00      1.00         1
+   Common Cold       1.00      1.00      1.00         1
+           Flu       1.00      0.50      0.67         2
+Food Poisoning       1.00      1.00      1.00         1
+      Migraine       0.50      1.00      0.67         1
+
+      accuracy                           0.83         6
+     macro avg       0.90      0.90      0.87         6
+  weighted avg       0.92      0.83      0.83         6
+
+Confusion matrix:
+[[1 0 0 0 0]
+ [0 1 0 0 0]
+ [0 0 1 0 1]
+ [0 0 0 1 0]
+ [0 0 0 0 1]]
